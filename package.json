@@ -1,0 +1,19 @@
+{
+  "name": "baluarte-content",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Domínio do Projeto Nexus Baluarte — Conteúdo narrativo e de entretenimento: crônicas, universos, biblioteca, filmes, memes, jogos leves e guias de",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "verificar": "node scripts/verificar-contrato.mjs"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
