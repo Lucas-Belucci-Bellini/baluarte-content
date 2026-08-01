@@ -1,0 +1,41 @@
+{
+  "$schema": "https://github.com/Lucas-Belucci-Bellini/baluarte-docs/blob/main/contrato.schema.json",
+  "nome": "baluarte-content",
+  "titulo": "Conteúdo narrativo",
+  "versao": "0.0.0",
+  "maturidade": "backlog",
+  "dono": "Lucas-Belucci-Bellini",
+  "responsabilidade": "Crônicas, universos, biblioteca, dossiês e páginas de leitura.",
+  "onda": 3,
+  "prioridade": "P1",
+  "rotas": [
+    "/biblioteca",
+    "/universo",
+    "/projetos",
+    "/memes",
+    "/filmes",
+    "/conselho"
+  ],
+  "eventos": {
+    "emite": [],
+    "consome": [
+      "route:change"
+    ]
+  },
+  "dependencias": [
+    "baluarte-core",
+    "baluarte-shell"
+  ],
+  "dependentes": [],
+  "integracao": {
+    "modo": "modulo-esm",
+    "orquestrador": "baluarte-core",
+    "registro": "registrarModulo(contrato, montar)",
+    "status": "proposto"
+  },
+  "inventario": {
+    "origem": "Lucas-Belucci-Bellini/Projeto-Baluarte",
+    "gerado_em": "2026-08-01",
+    "arquivos": 21
+  }
+}
