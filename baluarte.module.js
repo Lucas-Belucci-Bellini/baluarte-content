@@ -11,7 +11,7 @@
 export default {
   nome: 'content',
   versao: '0.1.0',
-  contrato: '1.0.0',
+  contrato: '1.1.0',
   natureza: 'paginas',
 
   /* Vazio de propósito: nada foi extraído ainda. Declarar rota cujo load
@@ -31,6 +31,36 @@ export default {
     { path: '/batalha-naval', titulo: 'Batalha Naval', peso: 'leve', origem: 'src/pages/batalha-naval.js' },
     { path: '/zomboid', titulo: 'Project Zomboid', peso: 'leve', origem: 'src/pages/zomboid.js' },
     { path: '/zomboid-admin', titulo: 'Zomboid — admin', peso: 'leve', origem: 'src/pages/zomboid-admin.js' },
+  ],
+
+  /* O que este domínio expõe na home (contrato §1.2, decisão D-003). São
+   * quatro entradas porque a home hoje mostra três contadores e duas
+   * prateleiras vindas daqui — cada uma vira uma declaração explícita. */
+  destaques: [
+    {
+      rotulo: 'Arcos',
+      rota: '/biblioteca',
+      total: 24,
+      fonte: 'src/data/cronicas.js — export ARCS_TOTAL (== ARCS.length, medido em 2026-08-02)',
+    },
+    {
+      rotulo: 'Capítulos',
+      rota: '/biblioteca',
+      total: 33,
+      fonte: 'src/data/cronicas.js — export CHAPTERS_TOTAL (soma dos chapters dos arcos, medido em 2026-08-02)',
+    },
+    {
+      rotulo: 'Universos',
+      rota: '/universo',
+      total: 21,
+      fonte: 'src/data/universos.js — export TOTAL_UNIVERSOS (== UNIVERSOS.length, medido em 2026-08-02)',
+      itens: () => import('./src/destaques-universos.js'),
+    },
+    {
+      rotulo: 'Crônicas',
+      rota: '/biblioteca',
+      itens: () => import('./src/destaques-cronicas.js'),
+    },
   ],
 
   /* Declarar é obrigatório: evento não declarado é acoplamento escondido. */
